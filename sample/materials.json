@@ -1,0 +1,771 @@
+[
+  {
+    "name": "1.5mm caurspidīgs orgstikls",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "9.97 €/m² / 62.34 €/loksne",
+    "prices": [
+      {
+        "raw_part": "9.97 €/m²",
+        "value": 9.97,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 9.97,
+        "price_per_sheet": 62.34
+      }
+    ]
+  },
+  {
+    "name": "10mm caurspīdīgs orgstikls",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "63.31 €/m² / 395.85 €/loksne",
+    "prices": [
+      {
+        "raw_part": "63.31 €/m²",
+        "value": 63.31,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 63.31,
+        "price_per_sheet": 395.85
+      }
+    ]
+  },
+  {
+    "name": "2mm caurspīdīgs orgstikls",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "8.39 €/m² / 52.46 €/loksne",
+    "prices": [
+      {
+        "raw_part": "8.39 €/m²",
+        "value": 8.39,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 8.39,
+        "price_per_sheet": 52.46
+      }
+    ]
+  },
+  {
+    "name": "2mm colorado",
+    "width_mm": 3050,
+    "height_mm": 2030,
+    "area_m2": 6.1915,
+    "price_raw": "0.00 €/m²",
+    "prices": [
+      {
+        "raw_part": "0.00 €/m²",
+        "value": 0.0,
+        "unit": "m2",
+        "provider": "Unknown",
+        "price_per_m2": 0.0,
+        "price_per_sheet": null
+      }
+    ]
+  },
+  {
+    "name": "3mm abpusējs kompozīts",
+    "width_mm": 1500,
+    "height_mm": 3050,
+    "area_m2": 4.575,
+    "price_raw": "13.25 €/m² / 60.62 €/loksne",
+    "prices": [
+      {
+        "raw_part": "13.25 €/m²",
+        "value": 13.25,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 13.25,
+        "price_per_sheet": 60.62
+      }
+    ]
+  },
+  {
+    "name": "3mm abpusējs kompozīts lielā loksne",
+    "width_mm": 2000,
+    "height_mm": 3050,
+    "area_m2": 6.1,
+    "price_raw": "17.50 €/m² / 106.75 €/loksne",
+    "prices": [
+      {
+        "raw_part": "17.50 €/m²",
+        "value": 17.5,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 17.5,
+        "price_per_sheet": 106.75
+      }
+    ]
+  },
+  {
+    "name": "3mm kartons bruns/bruns",
+    "width_mm": 1700,
+    "height_mm": 3000,
+    "area_m2": 5.1,
+    "price_raw": "1.37 €/m² / 7.00 €/loksne",
+    "prices": [
+      {
+        "raw_part": "1.37 €/m²",
+        "value": 1.37,
+        "unit": "m2",
+        "provider": "Storenso",
+        "price_per_m2": 1.37,
+        "price_per_sheet": 7.0
+      }
+    ]
+  },
+  {
+    "name": "3mm silver brushed (digital-druka turās klāt)",
+    "width_mm": 1500,
+    "height_mm": 3050,
+    "area_m2": 4.575,
+    "price_raw": "16.90 €/m² / 77.32 €/loksne",
+    "prices": [
+      {
+        "raw_part": "16.90 €/m²",
+        "value": 16.9,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 16.9,
+        "price_per_sheet": 77.32
+      }
+    ]
+  },
+  {
+    "name": "3mm silver brushed (ne digital-druka neturas klā)",
+    "width_mm": 1500,
+    "height_mm": 3050,
+    "area_m2": 4.575,
+    "price_raw": "13.90 €/m² / 63.59 €/loksne",
+    "prices": [
+      {
+        "raw_part": "13.90 €/m²",
+        "value": 13.9,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 13.9,
+        "price_per_sheet": 63.59
+      }
+    ]
+  },
+  {
+    "name": "3mm vienpusējs kompozīts lielā loksne",
+    "width_mm": 2000,
+    "height_mm": 3050,
+    "area_m2": 6.1,
+    "price_raw": "16.50 €/m² / 100.65 €/loksne",
+    "prices": [
+      {
+        "raw_part": "16.50 €/m²",
+        "value": 16.5,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 16.5,
+        "price_per_sheet": 100.65
+      }
+    ]
+  },
+  {
+    "name": "3mm vienpusējs kompozīts parastais",
+    "width_mm": 3050,
+    "height_mm": 1500,
+    "area_m2": 4.575,
+    "price_raw": "9.95 €/m² / 45.52 €/loksne",
+    "prices": [
+      {
+        "raw_part": "9.95 €/m²",
+        "value": 9.95,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 9.95,
+        "price_per_sheet": 45.52
+      }
+    ]
+  },
+  {
+    "name": "5mm caurspidigs orgstikls",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "31.94 €/m² / 199.70 €/loksne",
+    "prices": [
+      {
+        "raw_part": "31.94 €/m²",
+        "value": 31.94,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 31.94,
+        "price_per_sheet": 199.7
+      }
+    ]
+  },
+  {
+    "name": "I printo 3mm( balta iekša)",
+    "width_mm": 1220,
+    "height_mm": 2440,
+    "area_m2": 2.9768,
+    "price_raw": "5.29 €/m² / 15.75 €/loksne",
+    "prices": [
+      {
+        "raw_part": "5.29 €/m²",
+        "value": 5.29,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 5.29,
+        "price_per_sheet": 15.75
+      }
+    ]
+  },
+  {
+    "name": "komateks 3mm",
+    "width_mm": 2050,
+    "height_mm": 3050,
+    "area_m2": 6.2525,
+    "price_raw": "4.50 €/m² / 28.14 €/loksne",
+    "prices": [
+      {
+        "raw_part": "4.50 €/m²",
+        "value": 4.5,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 4.5,
+        "price_per_sheet": 28.14
+      }
+    ],
+    "group_name": "Komateks 3mm"
+  },
+  {
+    "name": "komateks balts 3mm  standarts mums",
+    "width_mm": 1560,
+    "height_mm": 3050,
+    "area_m2": 4.758,
+    "price_raw": "4.60 €/m² / 21.89 €/loksne",
+    "prices": [
+      {
+        "raw_part": "4.60 €/m²",
+        "value": 4.6,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 4.6,
+        "price_per_sheet": 21.89
+      }
+    ],
+    "group_name": "Komateks 3mm"
+  },
+  {
+    "name": "komateks 5mm Liela Loksne",
+    "width_mm": 2050,
+    "height_mm": 3050,
+    "area_m2": 6.2525,
+    "price_raw": "7.99 €/m² / 49.96 €/loksne",
+    "prices": [
+      {
+        "raw_part": "7.99 €/m²",
+        "value": 7.99,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 7.99,
+        "price_per_sheet": 49.96
+      }
+    ],
+    "group_name": "Komateks 5mm_gruppa"
+  },
+  {
+    "name": "komateks balts 5mm standarts mums",
+    "width_mm": 1560,
+    "height_mm": 3050,
+    "area_m2": 4.758,
+    "price_raw": "7.99 €/m² / 38.02 €/loksne",
+    "prices": [
+      {
+        "raw_part": "7.99 €/m²",
+        "value": 7.99,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 7.99,
+        "price_per_sheet": 38.02
+      }
+    ],
+    "group_name": "Komateks 5mm_gruppa"
+  },
+  {
+    "name": "Pets 0,75 mm  caurspīdīgs",
+    "width_mm": 1250,
+    "height_mm": 2050,
+    "area_m2": 2.5625,
+    "price_raw": "3.98 €/m² / 10.20 €/loksne",
+    "prices": [
+      {
+        "raw_part": "3.98 €/m²",
+        "value": 3.98,
+        "unit": "m2",
+        "provider": "Printpaks",
+        "price_per_m2": 3.98,
+        "price_per_sheet": 10.2
+      }
+    ]
+  },
+  {
+    "name": "caurspīdigs orgstikls 3mm",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "18.99 €/m² / 118.73 €/loksne",
+    "prices": [
+      {
+        "raw_part": "18.99 €/m²",
+        "value": 18.99,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 18.99,
+        "price_per_sheet": 118.73
+      }
+    ]
+  },
+  {
+    "name": "kapaline 5mm (putukartona loksnes)",
+    "width_mm": 1530,
+    "height_mm": 3050,
+    "area_m2": 4.6665,
+    "price_raw": "9.86 €/m² / 46.00 €/loksne",
+    "prices": [
+      {
+        "raw_part": "9.86 €/m²",
+        "value": 9.86,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 9.86,
+        "price_per_sheet": 46.0
+      }
+    ]
+  },
+  {
+    "name": "komateks 10mm",
+    "width_mm": 2050,
+    "height_mm": 3050,
+    "area_m2": 6.2525,
+    "price_raw": "15.25 €/m² / 95.35 €/loksne",
+    "prices": [
+      {
+        "raw_part": "15.25 €/m²",
+        "value": 15.25,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 15.25,
+        "price_per_sheet": 95.35
+      }
+    ]
+  },
+  {
+    "name": "komateks 19mm",
+    "width_mm": 3050,
+    "height_mm": 1530,
+    "area_m2": 4.6665,
+    "price_raw": "35.00 €/m² / 163.33 €/loksne",
+    "prices": [
+      {
+        "raw_part": "35.00 €/m²",
+        "value": 35.0,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 35.0,
+        "price_per_sheet": 163.33
+      }
+    ]
+  },
+  {
+    "name": "komateks 1mm (simona)",
+    "width_mm": 3050,
+    "height_mm": 1530,
+    "area_m2": 4.6665,
+    "price_raw": "4.10 €/m² / 14.47 €/loksne",
+    "prices": [
+      {
+        "raw_part": "4.10 €/m²",
+        "value": 4.1,
+        "unit": "m2",
+        "provider": "Unknown",
+        "price_per_m2": 4.1,
+        "price_per_sheet": 14.47
+      }
+    ]
+  },
+  {
+    "name": "komateks 2 mm lielās loksnes",
+    "width_mm": 2050,
+    "height_mm": 3050,
+    "area_m2": 6.2525,
+    "price_raw": "3.60 €/m² / 22.51 €/loksne",
+    "prices": [
+      {
+        "raw_part": "3.60 €/m²",
+        "value": 3.6,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 3.6,
+        "price_per_sheet": 22.51
+      }
+    ]
+  },
+  {
+    "name": "komateks 6mm",
+    "width_mm": 2050,
+    "height_mm": 3050,
+    "area_m2": 6.2525,
+    "price_raw": "8.99 €/m² / 56.21 €/loksne",
+    "prices": [
+      {
+        "raw_part": "8.99 €/m²",
+        "value": 8.99,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 8.99,
+        "price_per_sheet": 56.21
+      }
+    ]
+  },
+  {
+    "name": "komateks 8mm",
+    "width_mm": 2050,
+    "height_mm": 3050,
+    "area_m2": 6.2525,
+    "price_raw": "12.33 €/m² / 77.09 €/loksne",
+    "prices": [
+      {
+        "raw_part": "12.33 €/m²",
+        "value": 12.33,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 12.33,
+        "price_per_sheet": 77.09
+      }
+    ]
+  },
+  {
+    "name": "komateks melns 10mm",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "24.00 €/m² / 150.06 €/loksne",
+    "prices": [
+      {
+        "raw_part": "24.00 €/m²",
+        "value": 24.0,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 24.0,
+        "price_per_sheet": 150.06
+      }
+    ]
+  },
+  {
+    "name": "komateks melns 3mm lielās loksnes",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "7.02 €/m² / 43.89 €/loksne",
+    "prices": [
+      {
+        "raw_part": "7.02 €/m²",
+        "value": 7.02,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 7.02,
+        "price_per_sheet": 43.89
+      }
+    ]
+  },
+  {
+    "name": "komateks melns 5mm lielā loksne",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "11.62 €/m² / 72.65 €/loksne",
+    "prices": [
+      {
+        "raw_part": "11.62 €/m²",
+        "value": 11.62,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 11.62,
+        "price_per_sheet": 72.65
+      }
+    ]
+  },
+  {
+    "name": "metsaboard 355gr balts plānais kartons",
+    "width_mm": 720,
+    "height_mm": 1020,
+    "area_m2": 0.7344,
+    "price_raw": "1.25 €/m² / 0.92 €/loksne",
+    "prices": [
+      {
+        "raw_part": "1.25 €/m²",
+        "value": 1.25,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 1.25,
+        "price_per_sheet": 0.92
+      }
+    ]
+  },
+  {
+    "name": "mikrogofra balta/brūna 1.5mm (gofrētais kartons)",
+    "width_mm": 1200,
+    "height_mm": 2400,
+    "area_m2": 2.88,
+    "price_raw": "0.99 €/m² / 2.85 €/loksne",
+    "prices": [
+      {
+        "raw_part": "0.99 €/m²",
+        "value": 0.99,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 0.99,
+        "price_per_sheet": 2.85
+      }
+    ]
+  },
+  {
+    "name": "pentaprint 0.4mm balts",
+    "width_mm": 1000,
+    "height_mm": 1400,
+    "area_m2": 1.4,
+    "price_raw": "3.31 €/m² / 4.64 €/loksne",
+    "prices": [
+      {
+        "raw_part": "3.31 €/m²",
+        "value": 3.31,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 3.31,
+        "price_per_sheet": 4.64
+      }
+    ]
+  },
+  {
+    "name": "pentaprint 0.4mm caursspidigs",
+    "width_mm": 1000,
+    "height_mm": 1400,
+    "area_m2": 1.4,
+    "price_raw": "3.22 €/m² / 4.51 €/loksne",
+    "prices": [
+      {
+        "raw_part": "3.22 €/m²",
+        "value": 3.22,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 3.22,
+        "price_per_sheet": 4.51
+      }
+    ]
+  },
+  {
+    "name": "pentaprint balts 0.3mm",
+    "width_mm": 1000,
+    "height_mm": 1400,
+    "area_m2": 1.4,
+    "price_raw": "3.21 €/m² / 4.50 €/loksne",
+    "prices": [
+      {
+        "raw_part": "3.21 €/m²",
+        "value": 3.21,
+        "unit": "m2",
+        "provider": "Printpaks",
+        "price_per_m2": 3.21,
+        "price_per_sheet": 4.5
+      }
+    ]
+  },
+  {
+    "name": "pentaprint balts 0.7mm",
+    "width_mm": 1000,
+    "height_mm": 1400,
+    "area_m2": 1.4,
+    "price_raw": "4.35 €/m² / 6.09 €/loksne",
+    "prices": [
+      {
+        "raw_part": "4.35 €/m²",
+        "value": 4.35,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 4.35,
+        "price_per_sheet": 6.09
+      }
+    ]
+  },
+  {
+    "name": "pet g pienbalts (lumex A)",
+    "width_mm": 1250,
+    "height_mm": 2050,
+    "area_m2": 2.5625,
+    "price_raw": "5.66 €/m² / 14.50 €/loksne",
+    "prices": [
+      {
+        "raw_part": "5.66 €/m²",
+        "value": 5.66,
+        "unit": "m2",
+        "provider": "Printpaks",
+        "price_per_m2": 5.66,
+        "price_per_sheet": 14.5
+      }
+    ]
+  },
+  {
+    "name": "pienbalts orgstikls 10mm",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "74.00 €/m² / 462.69 €/loksne",
+    "prices": [
+      {
+        "raw_part": "74.00 €/m²",
+        "value": 74.0,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 74.0,
+        "price_per_sheet": 462.69
+      }
+    ]
+  },
+  {
+    "name": "pienbalts orgstikls 3mm",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "19.94 €/m² / 124.67 €/loksne",
+    "prices": [
+      {
+        "raw_part": "19.94 €/m²",
+        "value": 19.94,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 19.94,
+        "price_per_sheet": 124.67
+      }
+    ]
+  },
+  {
+    "name": "pienbalts orgstikls 5mm",
+    "width_mm": 3050,
+    "height_mm": 2050,
+    "area_m2": 6.2525,
+    "price_raw": "28.49 €/m² / 178.13 €/loksne",
+    "prices": [
+      {
+        "raw_part": "28.49 €/m²",
+        "value": 28.49,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 28.49,
+        "price_per_sheet": 178.13
+      }
+    ]
+  },
+  {
+    "name": "priplak classik 0.8mm balts",
+    "width_mm": 720,
+    "height_mm": 1020,
+    "area_m2": 0.7344,
+    "price_raw": "5.96 €/m² / 4.38 €/loksne",
+    "prices": [
+      {
+        "raw_part": "5.96 €/m²",
+        "value": 5.96,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 5.96,
+        "price_per_sheet": 4.38
+      }
+    ]
+  },
+  {
+    "name": "priplak classik 0.8mm melns",
+    "width_mm": 720,
+    "height_mm": 1000,
+    "area_m2": 0.72,
+    "price_raw": "6.11 €/m² / 4.40 €/loksne",
+    "prices": [
+      {
+        "raw_part": "6.11 €/m²",
+        "value": 6.11,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 6.11,
+        "price_per_sheet": 4.4
+      }
+    ]
+  },
+  {
+    "name": "serimatt 1.25mm",
+    "width_mm": 1220,
+    "height_mm": 2440,
+    "area_m2": 2.9768,
+    "price_raw": "3.12 €/m² / 9.30 €/loksne",
+    "prices": [
+      {
+        "raw_part": "3.12 €/m²",
+        "value": 3.12,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 3.12,
+        "price_per_sheet": 9.3
+      }
+    ]
+  },
+  {
+    "name": "serimatt 2mm",
+    "width_mm": 1220,
+    "height_mm": 2440,
+    "area_m2": 2.9768,
+    "price_raw": "4.48 €/m² / 13.35 €/loksne",
+    "prices": [
+      {
+        "raw_part": "4.48 €/m²",
+        "value": 4.48,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 4.48,
+        "price_per_sheet": 13.35
+      }
+    ]
+  },
+  {
+    "name": "stadūrs 10mm",
+    "width_mm": 2030,
+    "height_mm": 3050,
+    "area_m2": 6.1915,
+    "price_raw": "9.45 €/m² / 58.51 €/loksne",
+    "prices": [
+      {
+        "raw_part": "9.45 €/m²",
+        "value": 9.45,
+        "unit": "m2",
+        "provider": "Kviller",
+        "price_per_m2": 9.45,
+        "price_per_sheet": 58.51
+      }
+    ]
+  },
+  {
+    "name": "stadūrs 5 mm",
+    "width_mm": 2030,
+    "height_mm": 3050,
+    "area_m2": 6.1915,
+    "price_raw": "12.27 €/m² / 76.00 €/loksne",
+    "prices": [
+      {
+        "raw_part": "12.27 €/m²",
+        "value": 12.27,
+        "unit": "m2",
+        "provider": "Antalis",
+        "price_per_m2": 12.27,
+        "price_per_sheet": 76.0
+      }
+    ]
+  }
+]

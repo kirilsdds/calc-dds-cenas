@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ražošanas Cenu Kalkulators</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo-area">
+                <div class="logo-icon"></div>
+                <h1>Cenu Kalkulators</h1>
+            </div>
+            <p class="subtitle">Materiālu un apdrukas izmaksu aprēķins reāllaikā</p>
+            <nav class="app-nav">
+                <button type="button" id="nav-calculator" class="nav-btn active">Kalkulators</button>
+                <button type="button" id="nav-admin" class="nav-btn">Administrēšana</button>
+            </nav>
+        </header>
+
+        <!-- Calculator View -->
+        <main id="view-calculator" class="app-view calculator-grid">
+            <!-- Left Panel: Inputs -->
+            <section class="control-panel glass-card">
+                <h2>1. Parametri</h2>
+                
+                <!-- Material Search -->
+                <div class="input-group">
+                    <label for="material-search">Materiāls</label>
+                    <div class="search-wrapper">
+                        <input type="text" id="material-search" placeholder="Meklēt materiālu..." autocomplete="off">
+                        <span class="search-icon">🔍</span>
+                        <div id="search-results" class="dropdown-list hidden"></div>
+                    </div>
+                </div>
+
+                <!-- Selected Material Details -->
+                <div id="selected-material-card" class="material-details-card hidden">
+                    <h3 id="detail-name">Materiāla nosaukums</h3>
+                    <div class="detail-row hidden" id="detail-group-row">
+                        <span>Grupa:</span>
+                        <strong id="detail-group">-</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Loksnes izmēri:</span>
+                        <strong id="detail-size">-</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Cenas tips:</span>
+                        <strong id="detail-price-type">-</strong>
+                    </div>
+                    <div class="detail-row">
+                        <span>Piegādātājs:</span>
+                        <strong id="detail-supplier">-</strong>
+                    </div>
+                </div>
+
+                <!-- Dimensions & Qty -->
+                <div class="dimensions-row">
+                    <div class="input-group">
+                        <label for="input-width">Platums (mm)</label>
+                        <input type="number" id="input-width" value="500" min="1" step="1">
+                    </div>
+                    <div class="input-group">
+                        <label for="input-height">Augstums (mm)</label>
+                        <input type="number" id="input-height" value="500" min="1" step="1">
+                    </div>
+                </div>
+
+                <div class="dimensions-row">
+                    <div class="input-group">
+                        <label for="input-qty">Skaits (gab)</label>
+                        <input type="number" id="input-qty" value="1" min="1" step="1">
+                    </div>
+                    <div class="input-group">
+                        <label for="input-print-price">Druka (€/m²)</label>
+                        <input type="number" id="input-print-price" value="10" min="0" step="0.5">
+                    </div>
+                </div>
+
+                <div class="dimensions-row">
+                    <div class="input-group" id="input-markup-group">
+                        <label for="input-markup">Uzcenojums materiālam (%)</label>
+                        <input type="number" id="input-markup" value="45" min="0" step="5">
+                    </div>
+                    <div class="input-group">
+                        <label for="input-cut-price">Griešana (€/m)</label>
+                        <input type="number" id="input-cut-price" value="0" min="0" step="0.1">
+                    </div>
+                </div>
+
+
+                <!-- Pricing Method -->
+                <div class="input-group">
+                    <label>Aprēķina metode</label>
+                    <div class="radio-toggle-group">
+                        <label class="radio-toggle-item">
+                            <input type="radio" name="calc-method" value="raw" checked>
+                            <span class="toggle-button">Tīrā platība (m²)</span>
+                        </label>
+                        <label class="radio-toggle-item">
+                            <input type="radio" name="calc-method" value="nesting">
+                            <span class="toggle-button">Loksnes izklājums</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Settings / Extra details -->
+                <div class="extra-settings">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="include-vat">
+                        <span class="checkmark"></span>
+                        Iekļaut PVN (21%)
+                    </label>
+                </div>
+            </section>
+
+            <!-- Right Panel: Results & Visualizer -->
+            <section class="results-panel">
+                <!-- Summary Card -->
+                <div class="summary-card glass-card">
+                    <h2>2. Tāme</h2>
+                    <div class="pricing-summary">
+                        <div class="summary-item">
+                            <span class="label">Materiāls (ar uzcenojumu)</span>
+                            <span class="value" id="summary-material-cost">0.00 €</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label">Apdruka</span>
+                            <span class="value" id="summary-print-cost">0.00 €</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="label" id="summary-cut-label">Griešana (0.0 m)</span>
+                            <span class="value" id="summary-cut-cost">0.00 €</span>
+                        </div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-item subtotal" id="summary-subtotal-row">
+                            <span class="label">Kopā bez PVN</span>
+                            <span class="value" id="summary-subtotal">0.00 €</span>
+                        </div>
+                        <div class="summary-item vat-row hidden">
+                            <span class="label">PVN (21%)</span>
+                            <span class="value" id="summary-vat">0.00 €</span>
+                        </div>
+                        <div class="summary-item total">
+                            <span class="label" id="summary-total-label">Kopā</span>
+                            <span class="value" id="summary-total">0.00 €</span>
+                        </div>
+                    </div>
+
+                    <!-- Details breakdown list -->
+                    <div class="breakdown-details" id="breakdown-text">
+                        Izvēlieties materiālu un ievadiet izmērus, lai redzētu aprēķinu.
+                    </div>
+                </div>
+
+                <!-- Nesting Visualizer Card (Dynamic visibility) -->
+                <div id="visualizer-card" class="visualizer-card glass-card hidden">
+                    <div class="visualizer-header">
+                        <h2>3. Loksnes Izklājums</h2>
+                        <span class="badge" id="nesting-efficiency">Yield: -%</span>
+                    </div>
+                    <p class="nesting-stats" id="nesting-info">
+                        Loksnes izmērs: 3050x1530 mm | Nepieciešamas 0 loksnes.
+                    </p>
+                    <div id="nesting-options" class="nesting-options hidden"></div>
+                    <div class="canvas-container">
+                        <canvas id="nesting-canvas"></canvas>
+                    </div>
+                    <div class="canvas-legend">
+                        <span class="legend-item"><span class="legend-color used"></span>Izmantotais materiāls</span>
+                        <span class="legend-item"><span class="legend-color waste"></span>Atgriezumi</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Admin View -->
+        <main id="view-admin" class="app-view admin-grid hidden">
+            <section class="admin-list-panel glass-card">
+                <div class="admin-list-header">
+                    <h2>Materiāli</h2>
+                    <button type="button" id="btn-add-material" class="btn-primary">+ Jauns</button>
+                </div>
+                <div class="input-group admin-search-group">
+                    <input type="text" id="admin-search" placeholder="Meklēt materiālu..." autocomplete="off">
+                </div>
+                <div id="admin-material-list" class="admin-material-list"></div>
+                <div class="admin-list-footer">
+                    <button type="button" id="btn-reset-defaults" class="btn-ghost" disabled title="Noklusējuma atjaunošana ir atspējota. Cenas tiek saglabātas DB.">Atjaunot noklusējumu</button>
+                </div>
+
+                <!-- Group administration (manage materials inside groups) -->
+                <div class="admin-group-management">
+                    <div class="admin-list-header">
+                        <h2>Grupas</h2>
+                        <button type="button" id="btn-add-group-inline" class="btn-ghost btn-compact">+ Grupa</button>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="admin-group-select">Izvēlēties grupu</label>
+                        <select id="admin-group-select">
+                            <option value="">— Nav grupas —</option>
+                        </select>
+                    </div>
+
+                    <div class="admin-group-details">
+                        <div class="admin-group-details-header">
+                            <h3 id="admin-group-details-title">—</h3>
+                            <span id="admin-group-details-count" class="admin-group-details-count"></span>
+                        </div>
+
+                        <div id="admin-group-variants" class="admin-group-variants"></div>
+
+                        <div id="admin-group-empty-state" class="admin-empty-state hidden">
+                            <p>Grupai nav piesaistītu materiālu.</p>
+                        </div>
+                    </div>
+
+                    <div class="admin-group-add">
+                        <div class="input-group">
+                            <label for="admin-group-candidate-material">Pievienot materiālu</label>
+                            <select id="admin-group-candidate-material" disabled>
+                                <option value="">—</option>
+                            </select>
+                        </div>
+                        <button type="button" id="btn-add-material-to-group" class="btn-primary" disabled>Pievienot</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="admin-form-panel glass-card">
+                <div class="admin-form-header">
+                    <h2 id="admin-form-title">Rediģēt materiālu</h2>
+                    <span id="admin-save-status" class="admin-save-status"></span>
+                </div>
+
+                <form id="admin-material-form" class="admin-form hidden" onsubmit="return false">
+                    <div class="input-group">
+                        <label for="admin-group">Grupa</label>
+                        <div class="admin-group-row">
+                            <select id="admin-group">
+                                <option value="">— Bez grupas —</option>
+                            </select>
+                            <button type="button" id="btn-add-group" class="btn-ghost btn-compact">+ Grupa</button>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="admin-name">Nosaukums (variants)</label>
+                        <input type="text" id="admin-name" placeholder="Materiāla nosaukums" required>
+                    </div>
+
+                    <div class="dimensions-row">
+                        <div class="input-group">
+                            <label for="admin-width">Platums (mm)</label>
+                            <input type="number" id="admin-width" min="1" step="1" placeholder="3050">
+                        </div>
+                        <div class="input-group">
+                            <label for="admin-height">Augstums (mm)</label>
+                            <input type="number" id="admin-height" min="1" step="1" placeholder="1530">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Loksnes platība</label>
+                        <div class="admin-area-display" id="admin-area-display">—</div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="admin-provider">Piegādātājs</label>
+                        <input type="text" id="admin-provider" placeholder="Kviller, Antalis...">
+                    </div>
+
+                    <div class="dimensions-row">
+                        <div class="input-group">
+                            <label for="admin-price-m2">Cena (€/m²)</label>
+                            <input type="number" id="admin-price-m2" min="0" step="0.01" placeholder="0.00">
+                        </div>
+                        <div class="input-group">
+                            <label for="admin-price-sheet">Cena (€/loksne)</label>
+                            <input type="number" id="admin-price-sheet" min="0" step="0.01" placeholder="0.00">
+                        </div>
+                    </div>
+
+                    <p class="admin-price-hint">Mainot vienu cenu, otra tiek automātiski pārrēķināta pēc loksnes platības.</p>
+
+                    <div class="admin-form-actions">
+                        <button type="button" id="btn-delete-material" class="btn-danger hidden">Dzēst materiālu</button>
+                    </div>
+                </form>
+
+                <div id="admin-empty-state" class="admin-empty-state">
+                    <p>Izvēlieties materiālu no saraksta vai pievienojiet jaunu.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="materials-store.js"></script>
+    <script src="script.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
