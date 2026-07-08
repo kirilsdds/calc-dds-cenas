@@ -28,9 +28,25 @@ async function readJson(req) {
     }
 }
 
-export default async function handler(req) {
+function resolveApiPath(req) {
     const url = new URL(req.url);
-    const path = url.pathname;
+    let path = url.pathname;
+
+    if (path.startsWith('/api/') || path === '/api') {
+        return path;
+    }
+
+    const fnPrefix = '/.netlify/functions/api';
+    if (path === fnPrefix || path.startsWith(`${fnPrefix}/`)) {
+        const rest = path.slice(fnPrefix.length);
+        return `/api${rest || ''}`;
+    }
+
+    return path;
+}
+
+export default async function handler(req) {
+    const path = resolveApiPath(req);
     const method = req.method.toUpperCase();
 
     try {

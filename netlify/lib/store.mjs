@@ -1,11 +1,7 @@
-import { readFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { getStore } from '@netlify/blobs';
+import seedMaterials from '../../sample/materials.json' with { type: 'json' };
 
 const STORE_KEY = 'database';
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const SEED_PATH = join(__dirname, '../../sample/materials.json');
 
 function now() {
     return new Date().toISOString();
@@ -142,7 +138,7 @@ function getGroupVariants(materials, groups, groupId) {
 }
 
 async function seedFromJson() {
-    const seedItems = JSON.parse(readFileSync(SEED_PATH, 'utf8'));
+    const seedItems = seedMaterials;
     const groups = [];
     const materials = [];
     const groupCache = new Map();
